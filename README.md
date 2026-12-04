@@ -19,16 +19,16 @@ too.
 
 ### What is here
 
-**[EH14 X](https://github.com/bioxcompute/eh14x)** reads marker genes and
+**[EH14 X](https://github.com/silentoperon/eh14x)** reads marker genes and
 environmental DNA. It tells a real read from a PCR artefact better than the tool
 people use for it, 0.9735 against 0.9442 on the same set.
 
-**[dark-taxa-novelty](https://github.com/bioxcompute/dark-taxa-novelty)** is the
+**[dark-taxa-novelty](https://github.com/silentoperon/dark-taxa-novelty)** is the
 benchmark, with the baseline in one numpy file so you can beat it yourself.
 
 Nothing I have designed has been in a laboratory yet. When it has, the result
 goes up either way.
 
-[bioX](https://github.com/bioxcompute) ·
+[Silent Operon](https://github.com/silentoperon) ·
 [bioxcompute.com](https://bioxcompute.com) ·
 [ORCID](https://orcid.org/0009-0001-3411-1062)
