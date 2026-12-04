@@ -11,15 +11,15 @@ looks like nothing I know" without knowing what it is instead.
 The second half is health. Bacteria write short peptides to defend themselves,
 and the genes for them sit unread in public genomes. I look for the ones whose
 product has never been made, work out what it should weigh, and write the
-package a laboratory would need. One laboratory has been sitting on eight of
-them since 20 October 2026. Five others said no, all five for lack of capacity
-rather than the science.
+package a laboratory would need to grow it.
 
 I measure everything against the simplest method that could give the same
-answer. On recognising a taxon nothing has ever described, that method is
-counting four-letter words, and it is still ahead of my model: 0.7764 against
-0.7528 at 300 bases, and my interval of 0.722 to 0.7828 contains it, so the
-measurement does not separate the two. I publish that as well.
+answer, and I publish that comparison. On recognising a taxon nothing has ever
+described, EH14 X reaches AUC 0.7528 at 300 bases. The best published DNA
+foundation model on the same reads reaches 0.5715, and three of them cannot be
+told apart from guessing. Counting four-letter words reaches 0.7764, and my
+interval of 0.722 to 0.7828 contains it, so that measurement does not separate
+the two.
 
 ### What is here
 
